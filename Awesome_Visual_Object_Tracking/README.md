@@ -49,6 +49,11 @@
 
 ### :boom: Conference and Journal Papers :boom:
 ### ArXiv-2026
+- **SGLATrackV2:** Xue, Chaocan and Zhong, Bineng and Xue, Yuanliang and Liang, Qihua and Xia, Haiying and Song, Shuxiang and Ji, Rongrong.<br />
+  "Learning Adaptive Two-Stream One-Stage Vision Transformers for Real-Time UAV Tracking." TPAMI (2026).
+  [[paper](https://ieeexplore.ieee.org/abstract/document/11812706)]
+  [[code](https://github.com/GXNU-ZhongLab/SGLATrack)]
+  
 - **TaCo:** Qingmao Wei, Fagui Liu, Quan Tang.<br />
   "TaCo: Rethinking Correlation for Visual Tracking on Edge Devices." ArXiv (2026).
   [[paper](https://arxiv.org/abs/2611.34084)]
