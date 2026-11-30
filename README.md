@@ -2417,6 +2417,10 @@ Xiao-Jun Wu, Zhenhua Feng, Josef Kittler.<br />
 
 ### Papers
 #### 2026
+- **Diff-MM:** Xuan, Shiyu and Li, Zechao and Tang, Jinhui and Zhao, Maocheng.<br />
+  "Diff-MM: Exploring Pre-Trained Text-to-Image Generation Models for Unified Multi-Modal Object Tracking." TPAMI (2026).
+  [[paper](https://ieeexplore.ieee.org/abstract/document/11668692)]
+  
 - **CCLT:** Xingyu Tan, Chun Liu, Qing Song, Mengjie Hu.<br />
   "CCLT: Correction-Conditioned Low-Rank Exchange for Parameter-Efficient RGB-X Tracking." The Visual Computer (2026).
   [[paper](https://www.researchsquare.com/article/rs-11441577/v1)]
@@ -2626,10 +2630,6 @@ Xiao-Jun Wu, Zhenhua Feng, Josef Kittler.<br />
   "CSTrack: Enhancing RGB-X Tracking via Compact Spatiotemporal Features." ICML (2025).
   [[paper](https://arxiv.org/abs/2505.19434)] 
   [[code](https://github.com/XiaokunFeng/CSTrack)]
-  
-- **Diff-MM:** Shiyu Xuan, Zechao Li, Jinhui Tang.<br />
-  "Diff-MM: Exploring Pre-trained Text-to-Image Generation Model for Unified Multi-modal Object Tracking." ArXiv (2025).
-  [[paper](https://arxiv.org/abs/2505.12606)] 
   
 - **M3Track:** Tang, Zhangyong and Xu, Tianyang and Wu, Xiao-jun and Kittler, Josef.<br />
   "M3Track: Meta-Prompt for Multi-Modal Tracking." SPL (2025).
