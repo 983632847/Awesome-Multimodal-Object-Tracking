@@ -157,6 +157,11 @@ Coming soon.
 
 ### Papers
 #### 2026
+- **TrackWAM:** Zeying Gong, Heting Ying, Peng Liu, Yangyi Zhong, Rong Li, Tiancheng Zhao, Junwei Liang.<br />
+  "TrackWAM: Learning Predictive Dynamics for Embodied Visual Tracking." ArXiv (2026).
+  [[paper](https://arxiv.org/abs/2611.39292)] 
+  [[code](https://zeying-gong.github.io/TrackWAM-Web/)]
+  
 - **360UAV-ETrack:** Bingyu Li, Wu Du, Zhiyuan Zhao, Junyu Gao, Xuelong Li.<br />
   "Towards 360∘ Embodied UAV Tracking Without Turning." ArXiv (2026).
   [[paper](https://arxiv.org/abs/2611.33934)] 
@@ -2417,6 +2422,10 @@ Xiao-Jun Wu, Zhenhua Feng, Josef Kittler.<br />
 
 ### Papers
 #### 2026
+- **HiGRTrack:** Mingzhe Liu, Junkai Ding, Zhihao Chen, Yihan Ba, Yuk-Kit Hou, Junhan Sun, Weiyang Huang, Hang Guo, Tao Dai.<br />
+  "HiGRTrack: Hierarchical Gated Residual Collaboration for RGB-D-T Object Tracking." ArXiv (2026).
+  [[paper](https://arxiv.org/abs/2611.39786)]
+  
 - **Diff-MM:** Xuan, Shiyu and Li, Zechao and Tang, Jinhui and Zhao, Maocheng.<br />
   "Diff-MM: Exploring Pre-Trained Text-to-Image Generation Models for Unified Multi-Modal Object Tracking." TPAMI (2026).
   [[paper](https://ieeexplore.ieee.org/abstract/document/11668692)]
