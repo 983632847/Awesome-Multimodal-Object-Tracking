@@ -49,6 +49,14 @@
 
 ### :boom: Conference and Journal Papers :boom:
 ### ArXiv-2026
+- **PARMA:** Yitong Wang, Haoyang Tang, Jiayi Jiang, Mohit Gupta, Hongyi Wang.<br />
+  "PARMA: PARallel Memory Arbitration Policies for SAM-Based Visual Object Tracking." ArXiv (2026).
+  [[paper](https://arxiv.org/abs/2611.38094)]
+
+- **WhereTrack:** Jiazheng Song, Rui Zhou, Ziqi Guo, Haining Zhang, Zhongqun Zhang.<br />
+  "Where to Search? Generative Search Center Prediction Enhancing Visual Object Tracking Under Fast Motion." ArXiv (2026).
+  [[paper](https://arxiv.org/abs/2611.38586)]
+  
 - **SGLATrackV2:** Xue, Chaocan and Zhong, Bineng and Xue, Yuanliang and Liang, Qihua and Xia, Haiying and Song, Shuxiang and Ji, Rongrong.<br />
   "Learning Adaptive Two-Stream One-Stage Vision Transformers for Real-Time UAV Tracking." TPAMI (2026).
   [[paper](https://ieeexplore.ieee.org/abstract/document/11812706)]
