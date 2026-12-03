@@ -2739,6 +2739,11 @@ Coming soon.
 
 ### Papers
 #### 2026
+- **DSMTrack:** Zhang, Di and Yang, Kunpeng and Li, Dian and Jing, Xiongxiong and He, Xin and Ma, Huifang.<br />
+  "DSMTrack: Decoupling Spectral Information with Bidirectional Mamba for Reliable Interaction in Hyperspectral Object Tracking." TGRS (2026).
+  [[paper](https://xplorestaging.ieee.org/document/11816277)] 
+  [[code](https://github.com/RSII-NWNU/DSMTrack)]
+  
 - **HyMamba:** L Gao, Y Zhang, S Gao, Y Jiang, W Xie, Y Li.<br />
   "Mamba-Based Unified Cross-Depth and Temporal Spectral Learning for Hyperspectral Object Tracking." TCSVT (2026).
   [[paper](https://ieeexplore.ieee.org/abstract/document/11769758)] 
