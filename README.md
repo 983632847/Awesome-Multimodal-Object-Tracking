@@ -1182,6 +1182,10 @@ Jamshidjon Ganiev, Seung-Hwan Bae.<br />
 
 ### Papers
 #### 2026
+- **FMATrack:** Dawei Zhang, et al.<br />
+  "A frequency mixing single-stream framework with LoRA prompt tuning for RGBD tracking." Neurocomputing (2026).
+  [[paper](https://www.sciencedirect.com/science/article/pii/S0925231226014803)]
+  
 - **MICTracker:** Xuefeng Zhu, Tianyang Xu, Yifan Pan, Xiao-Jun Wu & Josef Kittler .<br />
   "MICTracker: Modality Informativeness Controlled Multi-modal Fusion
 for Adaptive RGB-D Visual Tracking." IJCV (2026).
