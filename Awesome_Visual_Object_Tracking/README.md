@@ -54,6 +54,11 @@
   [[paper](https://arxiv.org/abs/2612.00520)]
   [[code](https://github.com/LitingLin/LoRATv3)]
 
+- **TSD:** Zihao Li and Defeng Huang and Xiaoyu Guo and Cuiwei Chen and Shaotong Qi and Xiaowei Dai and Shuiwang Li.<br />
+  "TSD: A benchmark for object shadow tracking." Journal of Visual Communication and Image Representation (2026).
+  [[paper](https://www.sciencedirect.com/science/article/pii/S1047320326003329)]
+  [[code](https://github.com/ZihaoLi0807/TSD..git)]
+  
 - **SparTrack3D:** Mingqi Jiang, Aravindhan K Krishnan, Nilesh Suriyarachchi, Omid Alizadeh, Li Fuxin, Luca Carlone.<br />
   "SparTrack3D: Spatial Attention Distributions for Robust Tracking in 3D." ArXiv (2026).
   [[paper](https://arxiv.org/abs/2612.01257)]
