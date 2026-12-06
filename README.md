@@ -278,6 +278,10 @@ Coming soon.
 
 ### Papers
 #### 2026
+- **SEVLT:** Chuang Yang,Yuqin Zhu,Zhi Wang.<br />
+  "Vision-language tracking based on efficient semantic information updating." PLOS One (2026).
+  [[paper](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0362753)]
+  
 - **VQATrack:** Lingling Yang, et al.<br />
   "VQATrack:Visual Question Answering Model-Driven Lightweight UAV Visual-Language Object Tracking." ArXiv (2026).
   [[paper](https://www.researchsquare.com/article/rs-11561893/v1)] 
