@@ -53,6 +53,11 @@
   "LoRATv3: Foveated Search and Low-Cost Relocation in Frame-Wise Causal Trackers." ArXiv (2026).
   [[paper](https://arxiv.org/abs/2612.00520)]
   [[code](https://github.com/LitingLin/LoRATv3)]
+
+- **SparTrack3D:** Mingqi Jiang, Aravindhan K Krishnan, Nilesh Suriyarachchi, Omid Alizadeh, Li Fuxin, Luca Carlone.<br />
+  "SparTrack3D: Spatial Attention Distributions for Robust Tracking in 3D." ArXiv (2026).
+  [[paper](https://arxiv.org/abs/2612.01257)]
+  [[code](https://mingqij.github.io/spartrack3d/)]  
   
 - **PARMA:** Yitong Wang, Haoyang Tang, Jiayi Jiang, Mohit Gupta, Hongyi Wang.<br />
   "PARMA: PARallel Memory Arbitration Policies for SAM-Based Visual Object Tracking." ArXiv (2026).
