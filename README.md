@@ -1484,10 +1484,12 @@ Xiao-Jun Wu, Zhenhua Feng, Josef Kittler.<br />
 |  [DRGBT-1K](https://arxiv.org/abs/2607.19772) | arXiv-2026 | [DRGBT-1K](https://github.com/zhaodongAH/DRGBT-1K)  | 1,045 sequences with a total of 795K frame pairs | 
 
 ### Papers
-#### 2026
+#### 2027
 - **OTSID:** Shenghui Huang, Juanfeng Yang, Yuqi Wang, Lingwei Dang, Shuai Tang, Qingxin Xiao, Longkun Zou, Ke Chen, Qingyao Wu.<br />
-  "Beyond Missing Modalities: A Dynamic Target-Evidence Degradation Benchmark and Observability-Tempered State Innovation Diffusion for RGB-T Tracking." AAAI (2026).
+  "Beyond Missing Modalities: A Dynamic Target-Evidence Degradation Benchmark and Observability-Tempered State Innovation Diffusion for RGB-T Tracking." AAAI (2027).
   [[paper](https://arxiv.org/abs/2612.08791)]
+
+#### 2026
   
 - **RCEF:** Jinpeng Xu, Yingguang Hao, Hongyu Wang.<br />
   "Reliability-to-relevance reasoning for RGB-T tracking." IWACCE (2026).
