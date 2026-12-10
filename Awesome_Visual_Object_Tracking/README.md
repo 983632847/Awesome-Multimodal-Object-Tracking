@@ -48,7 +48,16 @@
   [[code](https://github.com/HamadYA/SAM3_Tracking_Zoo)]  
 
 ### :boom: Conference and Journal Papers :boom:
+### AAAI 2027
+- **OTSID:** Shenghui Huang, Juanfeng Yang, Yuqi Wang, Lingwei Dang, Shuai Tang, Qingxin Xiao, Longkun Zou, Ke Chen, Qingyao Wu.<br />
+  "Beyond Missing Modalities: A Dynamic Target-Evidence Degradation Benchmark and Observability-Tempered State Innovation Diffusion for RGB-T Tracking." AAAI (2027).
+  [[paper](https://arxiv.org/abs/2612.08791)]
+  
 ### ArXiv-2026
+- **Peekaboo:** Zile Guo, Enze Zhu, Zhan Chen, Kan Wei, Chang Tian, Xiaoxuan Liu, Lei Wang.<br />
+  "Peekaboo: Visibility-Adaptive World-Action Models for Occlusion-Robust UAV Tracking." ArXiv (2026).
+  [[paper](https://arxiv.org/abs/2612.11224)]
+  
 - **LoRATv3:** Liting Lin, Zhipeng Zhang, Yuqing Huang, Yong Xu, Haibin Ling.<br />
   "LoRATv3: Foveated Search and Low-Cost Relocation in Frame-Wise Causal Trackers." ArXiv (2026).
   [[paper](https://arxiv.org/abs/2612.00520)]
