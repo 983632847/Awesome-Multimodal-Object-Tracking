@@ -278,6 +278,11 @@ Coming soon.
 
 ### Papers
 #### 2026
+- **CatchAnything:** Jiawen Wen, Shuo Rong, Tianran Zhang, Shihao Wang, Penglei Sun, Wenxuan Song, Zhuoning Guo, Zhihao Wei, Henghua Zhang, Haoang Li, Xiaowen Chu.<br />
+  "CatchAnything: Fast Tracking Meets Sparse Memory-Guided MLLM Grounding for Vision-Language Tracking." ArXiv (2026).
+  [[paper](https://arxiv.org/abs/2612.09833)] 
+  [[code](https://jeffry-wen.github.io/CatchAnything/)]
+  
 - **SEVLT:** Chuang Yang,Yuqin Zhu,Zhi Wang.<br />
   "Vision-language tracking based on efficient semantic information updating." PLOS One (2026).
   [[paper](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0362753)]
