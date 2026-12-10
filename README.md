@@ -1485,6 +1485,10 @@ Xiao-Jun Wu, Zhenhua Feng, Josef Kittler.<br />
 
 ### Papers
 #### 2026
+- **OTSID:** Shenghui Huang, Juanfeng Yang, Yuqi Wang, Lingwei Dang, Shuai Tang, Qingxin Xiao, Longkun Zou, Ke Chen, Qingyao Wu.<br />
+  "Beyond Missing Modalities: A Dynamic Target-Evidence Degradation Benchmark and Observability-Tempered State Innovation Diffusion for RGB-T Tracking." AAAI (2026).
+  [[paper](https://arxiv.org/abs/2612.08791)]
+  
 - **RCEF:** Jinpeng Xu, Yingguang Hao, Hongyu Wang.<br />
   "Reliability-to-relevance reasoning for RGB-T tracking." IWACCE (2026).
   [[paper](https://doi.org/10.1117/12.3137713)]
@@ -2439,6 +2443,11 @@ Xiao-Jun Wu, Zhenhua Feng, Josef Kittler.<br />
 
 ### Papers
 #### 2026
+- Yanze Wang, Jinxu Huo, Jie Li, Mandong Hu.<br />
+  "Response-Guided Content Takeover for Multimodal Object Tracking under Abrupt Illumination Degradation." ArXiv (2026).
+  [[paper](https://arxiv.org/abs/2612.09727)] 
+  [[code](https://github.com/wangyanze123456/rdtnew)]
+  
 - **HiGRTrack:** Mingzhe Liu, Junkai Ding, Zhihao Chen, Yihan Ba, Yuk-Kit Hou, Junhan Sun, Weiyang Huang, Hang Guo, Tao Dai.<br />
   "HiGRTrack: Hierarchical Gated Residual Collaboration for RGB-D-T Object Tracking." ArXiv (2026).
   [[paper](https://arxiv.org/abs/2611.39786)]
