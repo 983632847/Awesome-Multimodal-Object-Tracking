@@ -2445,6 +2445,10 @@ Xiao-Jun Wu, Zhenhua Feng, Josef Kittler.<br />
 
 ### Papers
 #### 2026
+- Wang, Jiahao and Ma, Zhenyu and Wang, Xinyi and Wang, Jingyu.<br />
+  "Towards Unified yet Specialized Multimodal Visual Tracking via Mixture-of-Experts." TCSVT (2026).
+  [[paper](https://doi.org/10.1109/TCSVT.2026.3760544)]
+  
 - Yanze Wang, Jinxu Huo, Jie Li, Mandong Hu.<br />
   "Response-Guided Content Takeover for Multimodal Object Tracking under Abrupt Illumination Degradation." ArXiv (2026).
   [[paper](https://arxiv.org/abs/2612.09727)] 
