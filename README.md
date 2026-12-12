@@ -2937,6 +2937,10 @@ Coming soon.
   [[paper](https://www.sciencedirect.com/science/article/pii/S0957417426027582)] 
   [[code](https://github.com/Tao-GCPD/DeSSTrack)]
   
+- **RSTracker:** Yang Yang, Yuan Cao, Wenyu Li, Beichen Li, Yue Lang.<br />
+  "RSTracker: Robust Target Tracking in Radar Sequences." IEEE Internet of Things Journal (2025).
+  [[paper](https://doi.org/10.1109/JIOT.2026.3755130)] 
+  
 #### 2025
 - **VUOT & VTUTrack:** Qinghua Song, Xiaolei Wang .<br />
   "Efficient Transformer Network for Visible and Ultraviolet Object Tracking." CVM (2025).
