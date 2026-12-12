@@ -541,7 +541,7 @@ ZHEN ZHANG, YANFENG GU, AND TAO SHEN.<br />
   "RT-RMOT: A Dataset and Framework for RGB-Thermal Referring Multi-Object Tracking." ECCV (2026).
   [[paper](https://eccv.ecva.net/virtual/2026/poster/5378)] 
 
-- **SOVTrack:**Zekun QIAN ⋅ Ruize Han ⋅ Junhui Hou ⋅ Wei Feng.<br />
+- **SOVTrack:** Zekun QIAN ⋅ Ruize Han ⋅ Junhui Hou ⋅ Wei Feng.<br />
   "SOVTrack: Open-Vocabulary Multi-Object Tracking with Self-Supervised Pseudo Labeling and Feature Distillation." ECCV (2026).
   [[paper]( https://eccv.ecva.net/virtual/2026/poster/5099)] 
 
