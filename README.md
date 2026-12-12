@@ -391,7 +391,7 @@ Jamshidjon Ganiev, Seung-Hwan Bae.<br />
   [[project](https://mvlm-tft.github.io/)]
   [[code](https://github.com/inha-vllab/MVLM)]
   
-- Kaiyang Lan ⋅ Ying Cui ⋅ Chenchen Jing ⋅ Jianwei Zheng ⋅ Dongyan Guo.<br />
+- **TIMI:** Kaiyang Lan ⋅ Ying Cui ⋅ Chenchen Jing ⋅ Jianwei Zheng ⋅ Dongyan Guo.<br />
   "Beyond Explicit Language: Plug-and-Play Visual-to-Linguistic Modeling Toward General Object Tracking." CVPR (2026).
   [[paper](https://cvpr.thecvf.com/virtual/2026/poster/39805)] 
   [[code](XXXXXXXXXXXXXXXXXXXXXX)]
