@@ -1490,7 +1490,11 @@ Xiao-Jun Wu, Zhenhua Feng, Josef Kittler.<br />
   [[paper](https://arxiv.org/abs/2612.08791)]
 
 #### 2026
-  
+- **FADA:** Jianming Zhang, Yonghang Liu, Jun Long, Yiting Yang.<br />
+  "Frequency-Aware Dynamic Aggregation for Robust RGBT Tracking." ArXiv (2026).
+  [[paper](https://openaccess.thecvf.com/content/ACCV2026/html/Zhang_Frequency-Aware_Dynamic_Aggregation_for_Robust_RGBT_Tracking_ACCV_2026_paper.html)] 
+  [[code](https://github.com/Yh-cs/FADA)]
+    
 - **RCEF:** Jinpeng Xu, Yingguang Hao, Hongyu Wang.<br />
   "Reliability-to-relevance reasoning for RGB-T tracking." IWACCE (2026).
   [[paper](https://doi.org/10.1117/12.3137713)]
@@ -2771,6 +2775,11 @@ Coming soon.
 
 ### Papers
 #### 2026
+- **SparseMoE:** Gao, Long and Gao, Songyuheng and Zhang, Yunhe and He, Gang and Xie, Weiying and Lia, Yunsong.<br />
+  "Sparse Spectral Mixture-of-Experts Learning for Hyperspectral Object Tracking." TIP (2026).
+  [[paper](https://doi.org/10.1109/TIP.2026.3758233)] 
+  [[code](https://github.com/lgao001/SparseMoE)]
+  
 - **DSMTrack:** Zhang, Di and Yang, Kunpeng and Li, Dian and Jing, Xiongxiong and He, Xin and Ma, Huifang.<br />
   "DSMTrack: Decoupling Spectral Information with Bidirectional Mamba for Reliable Interaction in Hyperspectral Object Tracking." TGRS (2026).
   [[paper](https://xplorestaging.ieee.org/document/11816277)] 
