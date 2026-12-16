@@ -49,6 +49,11 @@
 
 ### :boom: Conference and Journal Papers :boom:
 ### AAAI 2027
+- **SBSTrack:** Guotian Zeng, Yuqing Huang, Xin Li, Si Wu, Yong Xu.<br />
+  "Spatially Balanced Supervision via Quality-Aware Positive Selection for Visual Tracking." AAAI (2026).
+  [[paper](https://arxiv.org/abs/2612.21021)]
+  [[code](https://github.com/RelayZ/SBSTrack)]
+  
 - **OTSID:** Shenghui Huang, Juanfeng Yang, Yuqi Wang, Lingwei Dang, Shuai Tang, Qingxin Xiao, Longkun Zou, Ke Chen, Qingyao Wu.<br />
   "Beyond Missing Modalities: A Dynamic Target-Evidence Degradation Benchmark and Observability-Tempered State Innovation Diffusion for RGB-T Tracking." AAAI (2027).
   [[paper](https://arxiv.org/abs/2612.08791)]
