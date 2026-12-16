@@ -1482,6 +1482,7 @@ Xiao-Jun Wu, Zhenhua Feng, Josef Kittler.<br />
 |  [LUART](https://github.com/NOP1224/Unaligned_RGBT_Tracking/blob/main/Unaligned_UAV_RGBT_Tracking__A_Largescale_Benchmark_and_A_Novel_Approach_AAAI_CRC.pdf)   |   AAAI-2026   |  [LUART](https://github.com/NOP1224/Unaligned_RGBT_Tracking)  | 1,453 video pairs,42 categories,1.02M frames   | 
 |  [CM-UOT](https://arxiv.org/abs/2607.18768)   |  arXiv-2026 | [CM-UOT](https://github.com/hongsmile365/sarla-)  | 1,079 cross-modal sequences,over 671K frames | 
 |  [DRGBT-1K](https://arxiv.org/abs/2607.19772) | arXiv-2026 | [DRGBT-1K](https://github.com/zhaodongAH/DRGBT-1K)  | 1,045 sequences with a total of 795K frame pairs | 
+|  [UAVTrack-110k](https://arxiv.org/abs/2612.20001) | arXiv-2026 | [UAVTrack-110k](https://arxiv.org/abs/2612.20001)  | 252 synchronized sequence pairs and 114,771 paired frames | 
 
 ### Papers
 #### 2027
@@ -1490,6 +1491,11 @@ Xiao-Jun Wu, Zhenhua Feng, Josef Kittler.<br />
   [[paper](https://arxiv.org/abs/2612.08791)]
 
 #### 2026
+- **UAVTrack-110k:** Menghao Hu, Shanheng Liu, Haowei Sun, Yufeng Wang, Shenghui Huang, Xiaoshan Yang, Ke Chen, Changsheng Xu, Ke Lu, Yaowei Wang.<br />
+  "UAVTrack-110k: A Benchmark and Alignment-Tolerant Framework for Misaligned RGB-T Anti-UAV Tracking." ArXiv (2026).
+  [[paper](https://arxiv.org/abs/2612.20001)] 
+  [[code](XXXXXXXXXXXXXXXXXXXXXX)]
+  
 - **FADA:** Jianming Zhang, Yonghang Liu, Jun Long, Yiting Yang.<br />
   "Frequency-Aware Dynamic Aggregation for Robust RGBT Tracking." ArXiv (2026).
   [[paper](https://openaccess.thecvf.com/content/ACCV2026/html/Zhang_Frequency-Aware_Dynamic_Aggregation_for_Robust_RGBT_Tracking_ACCV_2026_paper.html)] 
