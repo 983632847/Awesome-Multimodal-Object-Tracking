@@ -59,6 +59,10 @@
   [[paper](https://arxiv.org/abs/2612.08791)]
   
 ### ArXiv-2026
+- Artem Siryk, Roman Pflugfelder, Andraz Frelih, Daniel Cremers, Florian Holzapfel.<br />
+  "Towards Performance Evaluation of Object Tracking for Rapid Drone Motion in LWIR." ArXiv (2026).
+  [[paper](https://arxiv.org/abs/2612.27072)]
+  
 - **Peekaboo:** Zile Guo, Enze Zhu, Zhan Chen, Kan Wei, Chang Tian, Xiaoxuan Liu, Lei Wang.<br />
   "Peekaboo: Visibility-Adaptive World-Action Models for Occlusion-Robust UAV Tracking." ArXiv (2026).
   [[paper](https://arxiv.org/abs/2612.11224)]
