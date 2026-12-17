@@ -886,6 +886,11 @@ Jamshidjon Ganiev, Seung-Hwan Bae.<br />
 
 ### Papers
 #### 2026
+- **EPF:** Fuling Lin, Junjie Ye, Zhiqiang Chen, Changhong Fu, Peng Lu.<br />
+  "Learning Event Perturbation Field for Continuous Event Stream-Based Object Tracking." IEEE Robotics and Automation Letters (2026).
+  [[paper](https://arxiv.org/abs/2612.22313)] 
+  [[code](https://epft.github.io/)]
+  
 - **TrackAnyMotion:** Roberto Pellerito, Zijia Dai, Laurent Kneip, Davide Scaramuzza.<br />
   "3D Tracking Any Point with Events and Frames." ArXiv (2026).
   [[paper](https://arxiv.org/abs/2611.32883)]
@@ -1491,6 +1496,10 @@ Xiao-Jun Wu, Zhenhua Feng, Josef Kittler.<br />
   [[paper](https://arxiv.org/abs/2612.08791)]
 
 #### 2026
+- **CGA:** Binxin Luo, Haorui Zuo, Meihui Li, Naveed Akhtar.<br />
+  "Conditional Generative Alignment for Non-Aligned RGB-T Tracking." ArXiv (2026).
+  [[paper](https://arxiv.org/abs/2612.26086)]
+  
 - **UAVTrack-110k:** Menghao Hu, Shanheng Liu, Haowei Sun, Yufeng Wang, Shenghui Huang, Xiaoshan Yang, Ke Chen, Changsheng Xu, Ke Lu, Yaowei Wang.<br />
   "UAVTrack-110k: A Benchmark and Alignment-Tolerant Framework for Misaligned RGB-T Anti-UAV Tracking." ArXiv (2026).
   [[paper](https://arxiv.org/abs/2612.20001)] 
