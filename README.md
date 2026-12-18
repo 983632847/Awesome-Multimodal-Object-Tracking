@@ -156,6 +156,12 @@ If you find our work useful in your research, please consider citing:
 Coming soon.
 
 ### Papers
+#### 2027
+- **UAV-VLA Track:** Qiyao Zhang, Shuhua Zheng, Jianli Sun, Chengxiang Li, Xianke Wu, Deyi Ji, Qi Zhu, Zihan Song, Junqing Yang, Zhiyong Cui, Yisheng Lv, Yonglin Tian.<br />
+  "UAV-VLA Track: Benchmarking Vision-Language-Action Models for Embodied Aerial Tracking." AAAI (2027).
+  [[paper](https://arxiv.org/abs/2604.02241v3)] 
+  [[code](https://huggingface.co/datasets/Flying-Intelligence/UAV-VLA-Track)]
+
 #### 2026
 - **TrackWAM:** Zeying Gong, Heting Ying, Peng Liu, Yangyi Zhong, Rong Li, Tiancheng Zhao, Junwei Liang.<br />
   "TrackWAM: Learning Predictive Dynamics for Embodied Visual Tracking." ArXiv (2026).
