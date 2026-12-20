@@ -1510,7 +1510,12 @@ Xiao-Jun Wu, Zhenhua Feng, Josef Kittler.<br />
   "UAVTrack-110k: A Benchmark and Alignment-Tolerant Framework for Misaligned RGB-T Anti-UAV Tracking." ArXiv (2026).
   [[paper](https://arxiv.org/abs/2612.20001)] 
   [[code](XXXXXXXXXXXXXXXXXXXXXX)]
-  
+
+- **MSTrack:** Jin Shi, et al.<br />
+  "MSTrack: Multi-Modal Feature Aggregation and Spatio-Temporal Memory Context Encoding for Ground and UAV RGB-Thermal Infrared Tracking." Remote Sensing (2026).
+  [[paper](https://doi.org/10.3390/rs18224004)]
+
+    
 - **FADA:** Jianming Zhang, Yonghang Liu, Jun Long, Yiting Yang.<br />
   "Frequency-Aware Dynamic Aggregation for Robust RGBT Tracking." ArXiv (2026).
   [[paper](https://openaccess.thecvf.com/content/ACCV2026/html/Zhang_Frequency-Aware_Dynamic_Aggregation_for_Robust_RGBT_Tracking_ACCV_2026_paper.html)] 
