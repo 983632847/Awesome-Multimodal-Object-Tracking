@@ -1502,6 +1502,11 @@ Xiao-Jun Wu, Zhenhua Feng, Josef Kittler.<br />
   [[paper](https://arxiv.org/abs/2612.08791)]
 
 #### 2026
+- **STPTrack:** Lan, Wangming and Jin, Xin and Zhou, Wei and Zhang, Chen and Song, Bingbing and Jiang, Qian.<br />
+  "STPTrack: Semantic–Thermal Prior-Guided Tracking for Tiny UAVs in Long-distance Infrared Scenes." TGRS (2026).
+  [[paper](https://doi.org/10.1109/TGRS.2026.3764528)] 
+  [[code](https://github.com/jinxinhuo/STPTrack)]
+  
 - **CGA:** Binxin Luo, Haorui Zuo, Meihui Li, Naveed Akhtar.<br />
   "Conditional Generative Alignment for Non-Aligned RGB-T Tracking." ArXiv (2026).
   [[paper](https://arxiv.org/abs/2612.26086)]
