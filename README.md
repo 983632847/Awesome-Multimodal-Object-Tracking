@@ -1502,6 +1502,10 @@ Xiao-Jun Wu, Zhenhua Feng, Josef Kittler.<br />
   [[paper](https://arxiv.org/abs/2612.08791)]
 
 #### 2026
+- **DNSA:** Shenghui Huang and Shaomin Tang and Xinyi Li and Xu Qin and Binyuan Guo and Yuqi Wang and Ke Chen and Yuxin Deng and Qingyao Wu.<br />
+  "Dual Non-Stationarity-Aware Test-Time Fusion Adaptation for RGB-T Tracking." Information Fusion (2026).
+  [[paper](https://www.sciencedirect.com/science/article/pii/S1566253526009619)]
+  
 - **STPTrack:** Lan, Wangming and Jin, Xin and Zhou, Wei and Zhang, Chen and Song, Bingbing and Jiang, Qian.<br />
   "STPTrack: Semantic–Thermal Prior-Guided Tracking for Tiny UAVs in Long-distance Infrared Scenes." TGRS (2026).
   [[paper](https://doi.org/10.1109/TGRS.2026.3764528)] 
