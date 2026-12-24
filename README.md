@@ -163,6 +163,10 @@ Coming soon.
   [[code](https://huggingface.co/datasets/Flying-Intelligence/UAV-VLA-Track)]
 
 #### 2026
+- **LatentTrack:** Yuan Tang, Kaiwen Zhang, Chonglin Sun, Haibo Yang.<br />
+  "LatentTrack: Structured Latent Reasoning for Embodied Visual Tracking." ArXiv (2026).
+  [[paper](https://arxiv.org/abs/2612.37273)] 
+
 - **TrackWAM:** Zeying Gong, Heting Ying, Peng Liu, Yangyi Zhong, Rong Li, Tiancheng Zhao, Junwei Liang.<br />
   "TrackWAM: Learning Predictive Dynamics for Embodied Visual Tracking." ArXiv (2026).
   [[paper](https://arxiv.org/abs/2611.39292)] 
@@ -1502,6 +1506,11 @@ Xiao-Jun Wu, Zhenhua Feng, Josef Kittler.<br />
   [[paper](https://arxiv.org/abs/2612.08791)]
 
 #### 2026
+- **CoastWM:** Hongrui Liang, Yunfeng Yan.<br />
+  "CoastWM: Cross-Modal Outage-Aware Spatiotemporal World Model for Visible-Thermal Tracking." ArXiv (2026).
+  [[paper](https://arxiv.org/abs/2612.39117)] 
+  [[code](https://liang208263769-bit.github.io/CoastWM)]
+  
 - **DNSA:** Shenghui Huang and Shaomin Tang and Xinyi Li and Xu Qin and Binyuan Guo and Yuqi Wang and Ke Chen and Yuxin Deng and Qingyao Wu.<br />
   "Dual Non-Stationarity-Aware Test-Time Fusion Adaptation for RGB-T Tracking." Information Fusion (2026).
   [[paper](https://www.sciencedirect.com/science/article/pii/S1566253526009619)]
