@@ -59,6 +59,16 @@
   [[paper](https://arxiv.org/abs/2612.08791)]
   
 ### ArXiv-2026
+- **STS-CD:** Rui Yao, Qiuli Fan, Hancheng Zhu, Kunyang Sun, Xixi Li, Jiaqi Zhao, Yong Zhou.<br />
+  "STS-CD: Spatio-Temporal Semantic Causal Deconfounding for UAV Tracking." ArXiv (2026).
+  [[paper](https://arxiv.org/abs/2612.38222)]
+
+- **QIRTrack:** Yuanxi Dong, Chujie Wang, Shenghua Fan, Xi Chen, Chu He.<br />
+  "QIRTrack: Quality-Identity Routing for Single Object Tracking." ArXiv (2026).
+  [[paper](https://arxiv.org/abs/2612.38290)]
+  [[code](https://freeneydong.github.io/QIRTrack/)]
+
+  
 - Artem Siryk, Roman Pflugfelder, Andraz Frelih, Daniel Cremers, Florian Holzapfel.<br />
   "Towards Performance Evaluation of Object Tracking for Rapid Drone Motion in LWIR." ArXiv (2026).
   [[paper](https://arxiv.org/abs/2612.27072)]
