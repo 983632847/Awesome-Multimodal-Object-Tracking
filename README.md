@@ -163,6 +163,11 @@ Coming soon.
   [[code](https://huggingface.co/datasets/Flying-Intelligence/UAV-VLA-Track)]
 
 #### 2026
+- **UniTWM:** Jianan Zhang, Yitian Chen, Andrew Xu, Hailong Wang, Yanan Zhang, Wei Jia, Erkang Cheng.<br />
+  "UniTWM: Unified Target-Centric World Modeling for Embodied Visual Tracking." ArXiv (2026).
+  [[paper](https://arxiv.org/abs/2612.40159)] 
+  [[code](https://zjnhfut.github.io/unitwm/)]
+  
 - **LatentTrack:** Yuan Tang, Kaiwen Zhang, Chonglin Sun, Haibo Yang.<br />
   "LatentTrack: Structured Latent Reasoning for Embodied Visual Tracking." ArXiv (2026).
   [[paper](https://arxiv.org/abs/2612.37273)] 
