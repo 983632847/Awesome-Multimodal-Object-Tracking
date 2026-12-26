@@ -293,6 +293,10 @@ Coming soon.
 
 ### Papers
 #### 2026
+- **TextTrack:** Ahmed Elgazwy, Omar Abdelaziz, Mahmoud Soliman, Mohamed S. Shehata.<br />
+  "What Does a Caption Add to a Visual Tracker? A Controlled Study of Generated Language in One-Stream Tracking." WACV Workshops (2026).
+  [[paper](https://openaccess.thecvf.com/content/WACV2027W/MAVU/html/Elgazwy_What_Does_a_Caption_Add_to_a_Visual_Tracker_A_WACVW_2027_paper.html)]
+  
 - **CatchAnything:** Jiawen Wen, Shuo Rong, Tianran Zhang, Shihao Wang, Penglei Sun, Wenxuan Song, Zhuoning Guo, Zhihao Wei, Henghua Zhang, Haoang Li, Xiaowen Chu.<br />
   "CatchAnything: Fast Tracking Meets Sparse Memory-Guided MLLM Grounding for Vision-Language Tracking." ArXiv (2026).
   [[paper](https://arxiv.org/abs/2612.09833)] 
@@ -1511,6 +1515,10 @@ Xiao-Jun Wu, Zhenhua Feng, Josef Kittler.<br />
   [[paper](https://arxiv.org/abs/2612.08791)]
 
 #### 2026
+- **TSDA-Track:** Fereshteh Aghaee Meibodi, Amir Mehdi Soufi Enayati, Shadi Alijani, Homayoun Najjaran.<br />
+  "TSDA-Track: Template-Search Domain Adaptation via Feature Alignment for Cross-Modal Object Tracking." WACV (2026).
+  [[paper](https://arxiv.org/abs/2609.38637)]
+  
 - **CoastWM:** Hongrui Liang, Yunfeng Yan.<br />
   "CoastWM: Cross-Modal Outage-Aware Spatiotemporal World Model for Visible-Thermal Tracking." ArXiv (2026).
   [[paper](https://arxiv.org/abs/2612.39117)] 
