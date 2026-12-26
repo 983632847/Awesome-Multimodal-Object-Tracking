@@ -59,6 +59,10 @@
   [[paper](https://arxiv.org/abs/2612.08791)]
   
 ### ArXiv-2026
+- **MCDM-Track:** Shengjun Yang ⋅ Jiayao Zheng ⋅ Yongqiang Bai.<br />
+  "Motion-Calibrated Dynamic Token Memory for UAV Tracking." WACV (2026).
+  [[paper](https://wacv.thecvf.com/virtual/2027/poster/2139)]
+  
 - **STS-CD:** Rui Yao, Qiuli Fan, Hancheng Zhu, Kunyang Sun, Xixi Li, Jiaqi Zhao, Yong Zhou.<br />
   "STS-CD: Spatio-Temporal Semantic Causal Deconfounding for UAV Tracking." ArXiv (2026).
   [[paper](https://arxiv.org/abs/2612.38222)]
