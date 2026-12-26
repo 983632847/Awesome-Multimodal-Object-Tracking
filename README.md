@@ -163,6 +163,10 @@ Coming soon.
   [[code](https://huggingface.co/datasets/Flying-Intelligence/UAV-VLA-Track)]
 
 #### 2026
+- **EDT-Bench & EDT:** Jingyu Zhang, Dongdong Li, Yangliu Kuai, Yan Fan, Pengfei Zhu.<br />
+  "Embodied Drone Tracking in the Wild: Benchmark and Baseline." ArXiv (2026).
+  [[paper](https://arxiv.org/abs/2612.31889)]
+  
 - **UniTWM:** Jianan Zhang, Yitian Chen, Andrew Xu, Hailong Wang, Yanan Zhang, Wei Jia, Erkang Cheng.<br />
   "UniTWM: Unified Target-Centric World Modeling for Embodied Visual Tracking." ArXiv (2026).
   [[paper](https://arxiv.org/abs/2612.40159)] 
@@ -1515,6 +1519,10 @@ Xiao-Jun Wu, Zhenhua Feng, Josef Kittler.<br />
   [[paper](https://arxiv.org/abs/2612.08791)]
 
 #### 2026
+- **WaveTrack:** Zhang, Jianming and Long, Jun and Liu, Yonghang and Yu, Lunfu and Wang, Lei.<br />
+  "WaveTrack: Wave-Inspired Dynamic Coupling for RGBT Tracking." SPL (2026).
+  [[paper](https://doi.org/10.1109/LSP.2026.3765418)]
+  
 - **TSDA-Track:** Fereshteh Aghaee Meibodi, Amir Mehdi Soufi Enayati, Shadi Alijani, Homayoun Najjaran.<br />
   "TSDA-Track: Template-Search Domain Adaptation via Feature Alignment for Cross-Modal Object Tracking." WACV (2026).
   [[paper](https://arxiv.org/abs/2609.38637)]
