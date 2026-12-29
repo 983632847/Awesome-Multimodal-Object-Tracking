@@ -64,6 +64,12 @@
 [[paper](https://erk.fe.uni-lj.si/2026/papers/zupancic_muc%28sam3c__motion_aware%29.pdf)]
 [2026.12]
 
+- **CoWTracker2:** Zihang Lai, Tom Monnier, Andrea Vedaldi.<br />
+  "CoWTracker2: Motion-Aware Sparse Point Tracking by Warping." ArXiv (2026).
+  [[paper](https://arxiv.org/abs/2612.37752)] 
+  [[code](https://facebookresearch.github.io/cowtracker2/)]
+
+  
 - **StrongSiamDT:** Xiaolong Cui, Panlong Wu, Shan He, Xingxiu Li, Lingqi Kong, Ruohan Zhao.<br />
   "Towards stronger siamese tracker for robust infrared anti-UAV tracking." Infrared Physics & Technology (2026).
   [[paper](https://www.sciencedirect.com/science/article/abs/pii/S1350449526007334)]
