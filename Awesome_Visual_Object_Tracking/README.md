@@ -64,6 +64,11 @@
 [[paper](https://erk.fe.uni-lj.si/2026/papers/zupancic_muc%28sam3c__motion_aware%29.pdf)]
 [2026.12]
 
+- **StrongSiamDT:** Xiaolong Cui, Panlong Wu, Shan He, Xingxiu Li, Lingqi Kong, Ruohan Zhao.<br />
+  "Towards stronger siamese tracker for robust infrared anti-UAV tracking." Infrared Physics & Technology (2026).
+  [[paper](https://www.sciencedirect.com/science/article/abs/pii/S1350449526007334)]
+
+  
 - **MCDM-Track:** Shengjun Yang ⋅ Jiayao Zheng ⋅ Yongqiang Bai.<br />
   "Motion-Calibrated Dynamic Token Memory for UAV Tracking." WACV (2026).
   [[paper](https://wacv.thecvf.com/virtual/2027/poster/2139)]
