@@ -296,6 +296,12 @@ Coming soon.
 |  [RMOT26](https://arxiv.org/abs/2603.13759)   |   arXiv-2026   |  [RMOT26](https://huggingface.co/datasets/GAASH-Lab/RMOT26)  |  A diagnostic benchmark for reference-grounded, query-conditioned tracking, built from 7 MOT datasets (DanceTrack, MOT16/17, MOT20, SportsMOT, DAMUNT, PETS). 1,000 test instances (900 single-object, 100 multi-object), with occlusion-aware queries.  |
 
 ### Papers
+#### 2027
+- **MTATrack:** Gao Yike, Jiang Xinrui, Cao Bing.<br />
+  "MTATrack: Multimodal Temporal Alignment for Vision-Language Tracking." AAAI (2027).
+  [[paper](https://mp.weixin.qq.com/s/B7rj0_9ULDWi6sPLQlMuyg)] 
+  [[code](https://github.com/sherlock-gyk/MTATrack)]
+  
 #### 2026
 - **TextTrack:** Ahmed Elgazwy, Omar Abdelaziz, Mahmoud Soliman, Mohamed S. Shehata.<br />
   "What Does a Caption Add to a Visual Tracker? A Controlled Study of Generated Language in One-Stream Tracking." WACV Workshops (2026).
