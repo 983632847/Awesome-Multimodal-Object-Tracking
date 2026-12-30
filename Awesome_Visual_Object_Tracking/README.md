@@ -63,7 +63,12 @@
   "Unaligned RGBT UAV-Anti-UAV Tracking: A Benchmark." ArXiv (2026).
   [[paper](https://arxiv.org/abs/2612.44408)] 
   [[code](https://github.com/983632847/Awesome-Multimodal-Object-Tracking)]
-  
+
+- **CRAFT:** Xin Chen, Qiucheng Yu, Jiao Xu, Dong Wang, Huchuan Lu, Kede Ma.<br />
+  "CRAFT: Coding Agents for Visual Tracking Controller Design." ArXiv (2026).
+  [[paper](https://arxiv.org/abs/2612.41826)]
+
+    
 - **SAM3C:** Matjaˇz Zupanˇciˇc Muc, Alan Lukeˇziˇc, Matej Kristan.<br />
 "SAM3C: Motion-Aware Memory Consolidation for Robust Visual Object Tracking and Segmentation." ArXiv (2026).
 [[paper](https://erk.fe.uni-lj.si/2026/papers/zupancic_muc%28sam3c__motion_aware%29.pdf)]
