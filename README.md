@@ -28,6 +28,7 @@
 
 ## :collision: Highlights
 ![Last Updated](https://badgen.net/github/last-commit/983632847/Awesome-Multimodal-Object-Tracking?icon=github&label=last%20updated&color=blue)
+- 2026.12.28: The Paper of U3-RGBT was Online ([arXiv](https://arxiv.org/abs/2612.44408), [Project](https://github.com/983632847/Awesome-Multimodal-Object-Tracking)).
 - 2026.04.03: We Released WebUAV-3M dataset on ([ScienceDB](https://www.scidb.cn/detail?dataSetId=ac5c6e585d4f44469d89e45699a4e8a5&version=V1)).
 - 2026.01.23: We Released UAV-Anti-UAV dataset V1.5 with both Training and Test Sets Available ([Project](https://github.com/983632847/Awesome-Multimodal-Object-Tracking/tree/main/UAV-Anti-UAV)).
 - 2025.12.08: The Paper of UAV-Anti-UAV & MambaSTS was Online ([arXiv](https://arxiv.org/abs/2512.07385)).
