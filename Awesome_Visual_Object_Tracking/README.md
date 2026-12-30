@@ -59,6 +59,11 @@
   [[paper](https://arxiv.org/abs/2612.08791)]
   
 ### ArXiv-2026
+- **U3-RGBT:** Chunhui Zhang, Zhilong Zhang, Chengwei Li, Xiaoyang Lin, Jiajun Zhu, Dawei Lu, Yong Wang, Hongqi Fan.<br />
+  "Unaligned RGBT UAV-Anti-UAV Tracking: A Benchmark." ArXiv (2026).
+  [[paper](https://arxiv.org/abs/2612.44408)] 
+  [[code](https://github.com/983632847/Awesome-Multimodal-Object-Tracking)]
+  
 - **SAM3C:** Matjaˇz Zupanˇciˇc Muc, Alan Lukeˇziˇc, Matej Kristan.<br />
 "SAM3C: Motion-Aware Memory Consolidation for Robust Visual Object Tracking and Segmentation." ArXiv (2026).
 [[paper](https://erk.fe.uni-lj.si/2026/papers/zupancic_muc%28sam3c__motion_aware%29.pdf)]
