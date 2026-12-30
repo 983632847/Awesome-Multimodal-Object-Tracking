@@ -1538,7 +1538,12 @@ Xiao-Jun Wu, Zhenhua Feng, Josef Kittler.<br />
   "Unaligned RGBT UAV-Anti-UAV Tracking: A Benchmark." ArXiv (2026).
   [[paper](https://arxiv.org/abs/2612.44408)] 
   [[code](https://github.com/983632847/Awesome-Multimodal-Object-Tracking)]
-  
+
+- **SepTracker:** Fei Feng, Xiangbo Shu, Binqian Xu, Boyang Li, Weidong Sheng, Kehua Guo, Yimian Dai.<br />
+  "Infrared Small Target Tracking under Arbitrary One-to-Many Separation." TGRS (2026).
+  [[paper](https://arxiv.org/abs/2612.42811)] 
+  [[code](https://github.com/feifeng3989/SepTracker)]
+
 - **WaveTrack:** Zhang, Jianming and Long, Jun and Liu, Yonghang and Yu, Lunfu and Wang, Lei.<br />
   "WaveTrack: Wave-Inspired Dynamic Coupling for RGBT Tracking." SPL (2026).
   [[paper](https://doi.org/10.1109/LSP.2026.3765418)]
