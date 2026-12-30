@@ -294,6 +294,8 @@ Coming soon.
 |  [UAV-Anti-UAV](https://arxiv.org/abs/2512.07385)   |   arXiv-2025   | [UAV-Anti-UAV](https://github.com/983632847/Awesome-Multimodal-Object-Tracking) | The first million-scale multi-modal UAV-Anti-UAV benchmark, comprising 1.05 million frames across 1,810 videos.  |  
 |  [MUOT-3M](https://arxiv.org/abs/2602.18006)   |   arXiv-2026   | [MUOT-3M](https://github.com/AhsanBaidar/MUOT-3M_Dataset) | A 3 million frame multimodal underwater benchmark, comprising 3,030 videos.  |
 |  [RMOT26](https://arxiv.org/abs/2603.13759)   |   arXiv-2026   |  [RMOT26](https://huggingface.co/datasets/GAASH-Lab/RMOT26)  |  A diagnostic benchmark for reference-grounded, query-conditioned tracking, built from 7 MOT datasets (DanceTrack, MOT16/17, MOT20, SportsMOT, DAMUNT, PETS). 1,000 test instances (900 single-object, 100 multi-object), with occlusion-aware queries.  |
+|  [U3-RGBT](https://arxiv.org/abs/2612.44408)   |   arXiv-2026   | [U3-RGBT](https://github.com/983632847/Awesome-Multimodal-Object-Tracking) | The first unaligned RGBT UAV-Anti-UAV tracking benchmark, comprising 210 paired RGB-TIR video sequences totaling 282 K frames. |  
+
 
 ### Papers
 #### 2027
@@ -303,6 +305,11 @@ Coming soon.
   [[code](https://github.com/sherlock-gyk/MTATrack)]
   
 #### 2026
+- **U3-RGBT:** Chunhui Zhang, Zhilong Zhang, Chengwei Li, Xiaoyang Lin, Jiajun Zhu, Dawei Lu, Yong Wang, Hongqi Fan.<br />
+  "Unaligned RGBT UAV-Anti-UAV Tracking: A Benchmark." ArXiv (2026).
+  [[paper](https://arxiv.org/abs/2612.44408)] 
+  [[code](https://github.com/983632847/Awesome-Multimodal-Object-Tracking)]
+  
 - **TextTrack:** Ahmed Elgazwy, Omar Abdelaziz, Mahmoud Soliman, Mohamed S. Shehata.<br />
   "What Does a Caption Add to a Visual Tracker? A Controlled Study of Generated Language in One-Stream Tracking." WACV Workshops (2026).
   [[paper](https://openaccess.thecvf.com/content/WACV2027W/MAVU/html/Elgazwy_What_Does_a_Caption_Add_to_a_Visual_Tracker_A_WACVW_2027_paper.html)]
@@ -1517,6 +1524,7 @@ Xiao-Jun Wu, Zhenhua Feng, Josef Kittler.<br />
 |  [CM-UOT](https://arxiv.org/abs/2607.18768)   |  arXiv-2026 | [CM-UOT](https://github.com/hongsmile365/sarla-)  | 1,079 cross-modal sequences,over 671K frames | 
 |  [DRGBT-1K](https://arxiv.org/abs/2607.19772) | arXiv-2026 | [DRGBT-1K](https://github.com/zhaodongAH/DRGBT-1K)  | 1,045 sequences with a total of 795K frame pairs | 
 |  [UAVTrack-110k](https://arxiv.org/abs/2612.20001) | arXiv-2026 | [UAVTrack-110k](https://arxiv.org/abs/2612.20001)  | 252 synchronized sequence pairs and 114,771 paired frames | 
+|  [U3-RGBT](https://arxiv.org/abs/2612.44408)   |   arXiv-2026   | [U3-RGBT](https://github.com/983632847/Awesome-Multimodal-Object-Tracking) | The first unaligned RGBT UAV-Anti-UAV tracking benchmark, comprising 210 paired RGB-TIR video sequences totaling 282 K frames. |  
 
 ### Papers
 #### 2027
@@ -1525,6 +1533,11 @@ Xiao-Jun Wu, Zhenhua Feng, Josef Kittler.<br />
   [[paper](https://arxiv.org/abs/2612.08791)]
 
 #### 2026
+- **U3-RGBT:** Chunhui Zhang, Zhilong Zhang, Chengwei Li, Xiaoyang Lin, Jiajun Zhu, Dawei Lu, Yong Wang, Hongqi Fan.<br />
+  "Unaligned RGBT UAV-Anti-UAV Tracking: A Benchmark." ArXiv (2026).
+  [[paper](https://arxiv.org/abs/2612.44408)] 
+  [[code](https://github.com/983632847/Awesome-Multimodal-Object-Tracking)]
+  
 - **WaveTrack:** Zhang, Jianming and Long, Jun and Liu, Yonghang and Yu, Lunfu and Wang, Lei.<br />
   "WaveTrack: Wave-Inspired Dynamic Coupling for RGBT Tracking." SPL (2026).
   [[paper](https://doi.org/10.1109/LSP.2026.3765418)]
