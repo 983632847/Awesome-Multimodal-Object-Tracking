@@ -2539,6 +2539,10 @@ Xiao-Jun Wu, Zhenhua Feng, Josef Kittler.<br />
 
 ### Papers
 #### 2026
+- **MTPAT:** Zixuan Wang, Baojie Fan, Jiajun Ai.<br />
+  "Multi-modal tracking via proxy auxiliary token guided cross-modal fusion." PR (2026).
+  [[paper](https://www.sciencedirect.com/science/article/abs/pii/S0031320326025951)]
+  
 - Wang, Jiahao and Ma, Zhenyu and Wang, Xinyi and Wang, Jingyu.<br />
   "Towards Unified yet Specialized Multimodal Visual Tracking via Mixture-of-Experts." TCSVT (2026).
   [[paper](https://doi.org/10.1109/TCSVT.2026.3760544)]
